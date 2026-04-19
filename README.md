@@ -7,5 +7,6 @@
 3. Разреши установку из неизвестных источников в настройках телефона
 4. Установи и запускай!
 
+
 Или скачай напрямую:  
 [![Download APK](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Durashca/rust_ide_mobile/releases/download/v1.0/app-release.apk)
